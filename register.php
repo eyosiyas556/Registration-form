@@ -22,7 +22,7 @@
                     <label>Department</label>
                     <select name="dept">
                         <option value="Computer Science">Computer Science</option>
-                        <option value="Information Systems">Information Systems</option>
+                        <option value="power and control">power and control</option>
                         <option value="Software Engineering">Software Engineering</option>
                     </select>
                 </div>
