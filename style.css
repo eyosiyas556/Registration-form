@@ -1,0 +1,94 @@
+/* This makes the background light gray and centers the form */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* This creates the white "card" effect from your photo */
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+/* Wider version for the Registration page */
+.container.wide {
+    max-width: 850px;
+}
+
+h2 { 
+    text-align: center; 
+    font-size: 28px;
+    margin-bottom: 30px; 
+}
+
+.form-group { margin-bottom: 20px; }
+
+label { 
+    display: block; 
+    font-weight: 600; 
+    margin-bottom: 8px; 
+}
+
+/* Styles for inputs to match your image's rounded look */
+input[type="text"], 
+input[type="password"], 
+select, 
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Layout for the 3-column registration row */
+.row { 
+    display: flex; 
+    gap: 25px; 
+    margin-bottom: 20px; 
+}
+.col { flex: 1; }
+
+/* Button Styles */
+.button-group {
+    text-align: center;
+    margin-top: 25px;
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: opacity 0.2s;
+}
+
+button:hover { opacity: 0.9; }
+
+.btn-login, .btn-register { background-color: #007bff; } /* Blue */
+.btn-clear { background-color: #dc3545; }               /* Red */
+
+.link-text { 
+    text-align: center; 
+    margin-top: 20px; 
+}
+
+.link-text a { 
+    color: #007bff; 
+    text-decoration: none; 
+    font-size: 14px;
+}
